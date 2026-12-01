@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meet Upadhyay Website</title>
+<meta name="description" content="Meet Upadhyay: materials engineer working on additive manufacturing simulation, in-situ process monitoring and engineering education. PhD, University of British Columbia.">
+<meta property="og:title" content="Meet Upadhyay | Materials Engineer & Educator">
+<meta property="og:description" content="Additive manufacturing simulation, in-situ monitoring and engineering education.">
+<meta property="og:image" content="assets/img/og-card.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Meet Upadhyay</a>
+    <ul>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn" href="assets/Meet_Upadhyay_CV.pdf">CV (PDF)</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">PhD, Materials Engineering · UBC</span>
+      <h1>Meet Upadhyay</h1>
+      <p class="lede">I build fast simulations and in-situ monitoring tools for metal additive manufacturing, and I teach engineers to use data and software to make better parts.</p>
+      <div class="cta">
+        <a class="btn" href="#research">See my research</a>
+        <a class="btn ghost" href="#teaching">See my teaching</a>
+      </div>
+    </div>
+    <figure class="ph portrait" data-label="Headshot: assets/img/headshot.jpg">
+      <img src="assets/img/headshot.jpg" alt="Portrait of Meet Upadhyay" onerror="this.remove()">
+    </figure>
+  </div>
+  <div class="wrap">
+    <div class="stats" style="width:100%">
+      <div class="stat"><b>100×</b><span>faster thermal simulation for metal additive manufacturing</span></div>
+      <div class="stat"><b>4+</b><span>years teaching manufacturing, materials testing and process simulation to engineering students</span></div>
+      <div class="stat"><b>11</b><span>papers, talks and manuscripts</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- RESEARCH -->
+<section id="research">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Research</span>
+      <h2>Seeing and predicting what happens inside a metal 3D printer</h2>
+      <p>My PhD at UBC, working with Dr. Daan Maijer and Dr. Chad Sinclair, combines physics-based models, sensor signals and Python to catch defects in electron beam powder bed fusion while parts are being built.</p>
+    </div>
+
+    <div class="projects">
+
+      <article class="project">
+        <div class="ph-col">
+          <figure class="ph nat" data-label="Figure: reconstructed surface height map (assets/img/bse-reconstruction.png)">
+            <img src="assets/img/bse-reconstruction.png" alt="Surface height map reconstructed from backscattered electron signals" loading="lazy" onerror="this.remove()">
+          </figure>
+          <figcaption>Layer surface height reconstructed from backscattered electron signals.</figcaption>
+        </div>
+        <div>
+          <div class="tags"><span class="tag">In-situ monitoring</span><span class="tag">Electron beam PBF</span><span class="tag">Python</span></div>
+          <h3>Defect detection from backscattered electrons</h3>
+          <p>Built a model that turns signals from orthogonally placed backscatter electron detectors into surface height measurements, layer by layer, and explored how those height maps relate to porosity.</p>
+          <div class="impact"><span><strong>Impact:</strong> a route to in-process quality checks that look at every layer as it is built. Presented at AeroMat 2025 and published in the <a href="https://doi.org/10.1016/j.jmapro.2026.05.034" target="_blank" rel="noopener">Journal of Manufacturing Processes</a> (2026).</span></div>
+        </div>
+      </article>
+
+      <article class="project stack">
+        <div class="ph-col">
+          <figure class="ph nat" data-label="Photo or schematic: detector circuit and data acquisition (assets/img/detector-circuit.png)">
+            <img src="assets/img/detector-circuit.png" alt="Schematic: backscatter electron detectors, op-amp current-to-voltage converters, data acquisition, LabVIEW and Python" loading="lazy" onerror="this.remove()">
+          </figure>
+          <figcaption>Signal chain: two circular detectors, op-amp current-to-voltage converters (1 kΩ), data acquisition, LabVIEW logging and Python image generation. <a href="assets/img/detector-circuit.png" target="_blank" rel="noopener">Open full size</a></figcaption>
+        </div>
+        <div>
+          <div class="tags"><span class="tag">Instrumentation</span><span class="tag">LabVIEW</span><span class="tag">Signal processing</span></div>
+          <h3>Detector electronics and data acquisition</h3>
+          <p>Worked with collaborators who designed the mechanical components, and built an op-amp circuit that converts the small detector current to a voltage. Interfaced it with LabVIEW, then collected and analysed the data in Python.</p>
+          <div class="impact"><span><strong>Impact:</strong> a working signal chain from detector to data that the reconstruction models depend on. It also grounds my simulation work in real measurements.</span></div>
+        </div>
+      </article>
+
+      <article class="project stack">
+        <div class="ph-col">
+          <figure class="ph nat" data-label="Figure: backscatter signal simulation vs. detector position (assets/img/bse-scattering.jpg)">
+            <img src="assets/img/bse-scattering.jpg" alt="Simulated backscatter electron signal for different surface orientations" loading="lazy" onerror="this.remove()">
+          </figure>
+          <figcaption>Simulated signal as surface orientation and beam position change.</figcaption>
+        </div>
+        <div>
+          <div class="tags"><span class="tag">Modelling</span><span class="tag">Detector design</span></div>
+          <h3>How detector placement shapes the signal</h3>
+          <p>Developed a model of the backscattered electron scattering function that depends on surface orientation and the position of the electron source. It shows how detector placement affects what can be reconstructed.</p>
+          <div class="impact"><span><strong>Impact:</strong> guidance for where to put detectors in future systems. Manuscript in preparation.</span></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="ph-col">
+          <figure class="ph nat" data-label="Figure: thermal field or melt pool simulation (assets/img/thermal-model.png)">
+            <img src="assets/img/thermal-model.png" alt="Simulated temperature field in powder bed additive manufacturing" loading="lazy" onerror="this.remove()">
+          </figure>
+          <figcaption>Simulated thermal field during powder bed fusion.</figcaption>
+        </div>
+        <div>
+          <div class="tags"><span class="tag">ABAQUS</span><span class="tag">Fast-running models</span><span class="tag">Thermal FEM</span></div>
+          <h3>Fast thermal models for powder bed fusion</h3>
+          <p>Developed a fast-to-run model for metal additive manufacturing, and a mesoscale model that predicts melt pool width and depth as powder layer height varies. Studied how powder properties change simulation results.</p>
+          <div class="impact"><span><strong>Impact:</strong> simulations about 100× faster, which makes process exploration practical. Best Presentation Award, Holistic Innovation in Additive Manufacturing 2019.</span></div>
+        </div>
+      </article>
+
+      <article class="project stack">
+        <div class="ph-col">
+          <figure class="ph nat" data-label="Photo: 3D printed sand mold or casting (assets/img/sand-molds.png)">
+            <img src="assets/img/sand-molds.png" alt="Graphical abstract: topology optimization, casting modelling, printing sand molds and low pressure die casting" loading="lazy" onerror="this.remove()">
+          </figure>
+          <figcaption>From optimised design to cast part: topology optimization, casting simulation, printed sand molds and low pressure die casting. <a href="assets/img/sand-molds.png" target="_blank" rel="noopener">Open full size</a></figcaption>
+        </div>
+        <div>
+          <div class="tags"><span class="tag">Casting</span><span class="tag">Sustainability</span><span class="tag">Review</span></div>
+          <h3>3D printing for sand casting</h3>
+          <p>Early work with international collaborators: a review of 3D printing for rapid sand casting, and a study of how printed sand molds cut materials and hazardous chemical use in producing metal parts.</p>
+          <div class="impact"><span><strong>Impact:</strong> two journal papers on more energy-efficient, lower-waste metal part production.</span></div>
+        </div>
+      </article>
+
+    </div>
+
+    <h3 style="margin-top:44px">Tools I work with</h3>
+    <div class="chips">
+      <span class="chip">Python</span><span class="chip">MATLAB</span><span class="chip">ABAQUS</span><span class="chip">Simufact Welding</span>
+      <span class="chip">LabVIEW</span><span class="chip">Machine learning (regression)</span><span class="chip">SolidWorks</span><span class="chip">CATIA V5</span>
+      <span class="chip">Siemens NX</span><span class="chip">FDM printing</span><span class="chip">Materials testing</span><span class="chip">Optical microscopy</span>
+    </div>
+  </div>
+</section>
+
+<!-- TEACHING -->
+<section id="teaching" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Teaching</span>
+      <h2>Helping engineers learn simulation, programming and manufacturing</h2>
+      <p>I have taught as a sessional instructor, guest instructor and teaching assistant across UBC Materials and Manufacturing Engineering, and I study what works through the scholarship of teaching and learning.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <figure class="ph nat" data-label="Photo or screenshot: lab session or simulation tutorial (assets/img/teaching-lab.jpg)">
+          <img src="assets/img/teaching-lab.jpg" alt="Students in the engineering materials laboratory" loading="lazy" onerror="this.remove()">
+        </figure>
+        <span class="kicker">Sessional instructor</span>
+        <h3>APSC 279 · MTRL 361</h3>
+        <ul>
+          <li><b>APSC 279, Engineering Materials Laboratory:</b> hands-on testing of metals, polymers, ceramics, composites, wood and glass, tied to structure-property relationships.</li>
+          <li><b>MTRL 361, Modelling of Materials Processes:</b> ABAQUS module for a class of about 90, with worked casting, welding and composites examples and redesigned assessments.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <figure class="ph nat" data-label="Screenshot: a Camtasia tutorial frame (assets/img/tutorials.jpg)">
+          <img src="assets/img/tutorials.jpg" alt="Frame from a software tutorial video" loading="lazy" onerror="this.remove()">
+        </figure>
+        <span class="kicker">Instructional resources</span>
+        <h3>Software tutorials and a software switch</h3>
+        <ul>
+          <li>Created video tutorials in Camtasia and presentation tutorials for ABAQUS and Simufact.</li>
+          <li>Led the change of the welding course (MTRL 472) from ABAQUS to Simufact with minimal supervision, supporting students through the transition.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <figure class="ph nat" data-label="Screenshot: Jupyter notebook or chart from the study (assets/img/jupyter-study.jpg)">
+          <img src="assets/img/jupyter-study.jpg" alt="Jupyter notebook used in thermodynamics teaching" loading="lazy" onerror="this.remove()">
+        </figure>
+        <span class="kicker">Teaching as Research</span>
+        <h3>Python notebooks in thermodynamics</h3>
+        <ul>
+          <li>Ethics-approved survey study on how Jupyter notebooks affect student confidence and perception of programming in MANU 261 and lab courses.</li>
+          <li>Early finding: editable, pre-solved notebooks let students focus on engineering analysis rather than syntax.</li>
+          <li>Paper at CEEA 2026. <a href="https://manu-ubc.github.io/manu230/intro.html" target="_blank" rel="noopener">Open the notebooks</a>.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <span class="kicker">Responding to feedback</span>
+        <h3>Improving a course each term</h3>
+        <ul>
+          <li>In MANU 261 Thermodynamics, a midterm survey showed property diagrams and choosing the right table were hard.</li>
+          <li>I added targeted practice questions and iClicker questions on those concepts, and bonus marks to encourage tutorial submissions.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <span class="kicker">Guest lectures</span>
+        <h3>Guest lectures across the curriculum</h3>
+        <ul>
+          <li>Heat treatment and welding (MANU 230)</li>
+          <li>Additive manufacturing and design for 3D printing (MANU 230)</li>
+          <li>Plastics recycling, with a critique of Recycle BC (MANU 230)</li>
+          <li>Risk management for engineers (IGEN 330)</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <span class="kicker">Teaching philosophy</span>
+        <h3>Teaching statement</h3>
+        <p>How I set learning goals, use evidence from practice, and bring industry 4.0 skills into the classroom.</p>
+        <p><a class="btn ghost" href="assets/Teaching_Statement.pdf">Read the statement (PDF)</a></p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:44px">Teaching recognition</h3>
+    <ul class="awards">
+      <li class="star">Killam Graduate Teaching Assistant Award<small>UBC · 2024</small></li>
+      <li class="star">Teaching As Research Award<small>CIRTL, UBC · 2024–2025</small></li>
+      <li>Certificate in Advanced Teaching and Learning<small>CTLT, UBC · 2023–2024</small></li>
+      <li>CIRTL Associate<small>CTLT, UBC · 2024</small></li>
+    </ul>
+  </div>
+</section>
+
+<!-- PUBLICATIONS -->
+<section id="publications">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Publications</span>
+      <h2>Papers, talks and manuscripts</h2>
+      <p>Research on additive manufacturing and casting, plus engineering education scholarship. Google Scholar and ORCID links are in the <a href="#contact">contact section</a>.</p>
+    </div>
+
+    <ol class="pubs">
+      <li class="pub"><div class="yr">2026</div><div>
+        <span class="t">Improving Student Perception and Confidence Using Programming in Manufacturing Engineering</span>
+        <div class="m"><b>Upadhyay, M.</b>, Keulen, C. · Canadian Engineering Education Association (CEEA) Conference Proceedings</div>
+        <div class="links"><span class="status soft">Education</span></div></div></li>
+
+      <li class="pub"><div class="yr">2026</div><div>
+        <span class="t">Enhancing Backscatter Electron based Surface Height Reconstructions in Electron Beam Powder Bed Fusion and Exploring Correlations to Porosity</span>
+        <div class="m"><b>Upadhyay, M.</b>, McDonald, T., Horn, T., Britton, T.B., Sinclair, C., Maijer, D. · Journal of Manufacturing Processes, 172, 54–69</div>
+        <div class="links"><span class="status">Journal article</span><a href="https://doi.org/10.1016/j.jmapro.2026.05.034" target="_blank" rel="noopener">DOI: 10.1016/j.jmapro.2026.05.034</a></div></div></li>
+
+      <li class="pub"><div class="yr">2026</div><div>
+        <span class="t">Influence of Detector Parameters on Backscatter Electron-Based Surface Height Reconstruction in Electron Beam Powder Bed Fusion</span>
+        <div class="m"><b>Upadhyay, M.</b>, Sinclair, C.W., Maijer, D.M.</div>
+        <div class="links"><span class="status">In preparation</span></div></div></li>
+
+      <li class="pub"><div class="yr">2025</div><div>
+        <span class="t">In-situ Defect Detection in Electron Beam Powder Bed Fusion via Surface Height Reconstruction from Backscattered Electron Signals</span>
+        <div class="m"><b>Upadhyay, M.</b>, Sinclair, C., McDonald, T., Horn, T., Maijer, D. · 36th Advanced Aerospace Materials and Processes (AeroMat) Conference, May 2025</div>
+        <div class="links"><span class="status soft">Conference talk</span></div></div></li>
+
+      <li class="pub"><div class="yr">2024</div><div>
+        <span class="t">Collaborative Learning in Large Classrooms (participatory session)</span>
+        <div class="m"><b>Upadhyay, M.</b> · Graduate Students in Teaching Conference, CTLT, UBC, May 2024</div>
+        <div class="links"><span class="status soft">Conference session</span></div></div></li>
+
+      <li class="pub"><div class="yr">2023</div><div>
+        <span class="t">Effect of powder properties on mesoscale thermal FEM simulations of powder bed additive manufacturing</span>
+        <div class="m"><b>Upadhyay, M.</b>, Sinclair, C., Maijer, D. · IOP Conference Series: Materials Science and Engineering, 1281(1), 012013</div>
+        <div class="links"><a href="https://scholar.google.com/scholar?q=Effect+of+powder+properties+on+mesoscale+thermal+FEM+simulations+of+powder+bed+additive+manufacturing" target="_blank" rel="noopener">Find online</a></div></div></li>
+
+      <li class="pub"><div class="yr">2019</div><div>
+        <span class="t">Fast-to-Run Predictive Model for Thermal Fields During Additive Manufacturing</span>
+        <div class="m"><b>Upadhyay, M.</b>, Maijer, D., Cockcroft, S. · Holistic Innovation in Additive Manufacturing, Vol. 2 · <b>Best Presentation Award</b></div>
+        <div class="links"><span class="status soft">Conference</span></div></div></li>
+
+      <li class="pub"><div class="yr">2019</div><div>
+        <span class="t">Reduced consumption of materials and hazardous chemicals for energy efficient production of metal parts through 3D printing of sand molds</span>
+        <div class="m">Sivarupan, T., <b>Upadhyay, M.</b>, Ali, Y., El Mansori, M., Dargusch, M.S. · Journal of Cleaner Production, 224, 411–420</div>
+        <div class="links"><a href="https://scholar.google.com/scholar?q=Reduced+consumption+of+materials+and+hazardous+chemicals+for+energy+efficient+production+of+metal+parts+through+3D+printing+of+sand+molds" target="_blank" rel="noopener">Find online</a></div></div></li>
+
+      <li class="pub"><div class="yr">2017</div><div>
+        <span class="t">3D printing for rapid sand casting: a review</span>
+        <div class="m"><b>Upadhyay, M.</b>, Sivarupan, T., El Mansori, M. · Journal of Manufacturing Processes, 29, 211–220</div>
+        <div class="links"><a href="https://scholar.google.com/scholar?q=3D+printing+for+rapid+sand+casting+A+review" target="_blank" rel="noopener">Find online</a></div></div></li>
+
+      <li class="pub"><div class="yr">2016</div><div>
+        <span class="t">Development of a Chassis Mounted Multistage Axial Flow Turbine for Wind Energy Harvesting on a Cruising Transport Vehicle: A CFD Based Approach</span>
+        <div class="m">Hegde, S.S., Thamban, A., Ahmed, A., <b>Upadhyay, M.</b>, Mahalingam, A. · ASME Energy Sustainability, V001T14A003</div>
+        <div class="links"><a href="https://scholar.google.com/scholar?q=Development+of+a+Chassis+Mounted+Multistage+Axial+Flow+Turbine+for+Wind+Energy+Harvesting" target="_blank" rel="noopener">Find online</a></div></div></li>
+
+      <li class="pub"><div class="yr">2016</div><div>
+        <span class="t">Highway mounted horizontal axial flow turbines for wind energy harvesting from cruising vehicles</span>
+        <div class="m">Hegde, S.S., Thamban, A., Bhai, S.P.M., Ahmed, A., <b>Upadhyay, M.</b>, Joishy, A., Mahalingam, A. · ASME International Mechanical Engineering Congress and Exposition, V06BT08A043</div>
+        <div class="links"><a href="https://scholar.google.com/scholar?q=Highway+mounted+horizontal+axial+flow+turbines+for+wind+energy+harvesting+from+cruising+vehicles" target="_blank" rel="noopener">Find online</a></div></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="alt">
+  <div class="wrap two">
+    <div>
+      <span class="eyebrow">Experience</span>
+      <h2>Research, student support and outreach</h2>
+      <ul class="timeline">
+        <li><span class="when">2021 – 2026</span><h3>Graduate Research Assistant, UBC</h3>
+          <p>Trained new graduate students on equipment and software.</p></li>
+        <li><span class="when">2024 – 2026</span><h3>Special Programs Coordinator, Graduate and Postdoctoral Studies, UBC</h3>
+          <p>Built orientation webinars for new domestic and international graduate students, welcomed 400+ students at GradStart, and ran weekly writing groups.</p></li>
+        <li><span class="when">2020</span><h3>Summer Academy Instructor, Simon Fraser University</h3>
+          <p>Designed science activities and at-home kits for middle and high school students, moving quickly to online classes of 20+.</p></li>
+        <li><span class="when">2018 – 2020</span><h3>Let's Talk Science volunteer</h3>
+          <p>Trained other volunteers, visited local schools and ran multi-day rural outreach trips in interior BC.</p></li>
+        <li><span class="when">2018</span><h3>Student Fundraiser, UBC</h3>
+          <p>Raised over $7,000 in five months by building relationships with alumni.</p></li>
+      </ul>
+    </div>
+    <div>
+      <span class="eyebrow">Education and honours</span>
+      <h2>Background</h2>
+      <ul class="timeline">
+        <li><span class="when">2021 – Aug 2026</span><h3>Ph.D., Materials Engineering, UBC</h3>
+          <p>Electron beam additive manufacturing: fast-running models and process monitoring with backscattered electrons.</p></li>
+        <li><span class="when">2017 – 2020</span><h3>M.A.Sc., Materials Engineering, UBC</h3></li>
+        <li><span class="when">2013 – 2017</span><h3>B.Tech., Mechanical Engineering, NIT India</h3></li>
+      </ul>
+      <ul class="awards">
+        <li>British Columbia Graduate Scholarship<small>Province of BC · 2024–2025</small></li>
+		<li>Graduate Teaching Assistant Killam Award<small>UBC · 2023–2024</small></li>
+        <li>President's Academic Excellence Initiative PhD Award<small>UBC · 2021–2024</small></li>
+        <li>Faculty of Applied Science Graduate Award<small>UBC · 2021–2023</small></li>
+        <li>Best Presentation Award<small>Holistic Innovation in Additive Manufacturing · 2019</small></li>
+        <li>Charpak Research Scholarship<small>Government of France · 2016</small></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Contact</span>
+      <h2>Let's talk</h2>
+      <p>I'm open to roles in manufacturing process monitoring, simulation and optimization.</p>
+    </div>
+    <div class="cta">
+      <a class="btn" href="mailto:meet.upadhyay@ubc.ca">meet.upadhyay@ubc.ca</a>
+      <!-- TODO: replace # with your real profile URLs, or delete the ones you do not use -->
+      <a class="btn ghost" href="https://www.linkedin.com/in/meet-upadhyay/">LinkedIn</a>
+      <a class="btn ghost" href="https://scholar.google.com/citations?user=9tzEPQEAAAAJ&hl=en">Google Scholar</a>
+      <a class="btn ghost" href="https://github.com/Meet-Upadhyay-24/electron-photometric-studio">GitHub</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer><div class="wrap">© 2026 Meet Upadhyay</div></footer>
+</body>
+</html>
